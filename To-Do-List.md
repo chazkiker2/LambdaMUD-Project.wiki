@@ -1,5 +1,16 @@
 # Task Tracking — To-Do List
 
+## Table of Contents
+
+- [Task Tracking — To-Do List](#task-tracking-to-do-list)
+  - [Table of Contents](#table-of-contents)
+  - [Project Set Up](#project-set-up)
+    - [Trello Set Up](#trello-set-up)
+  - [Spec](#spec)
+    - [Client](#client)
+    - [Server](#server)
+    - [General](#general)
+    - [Extra Features](#extra-features)
 
 ## Project Set Up
 
