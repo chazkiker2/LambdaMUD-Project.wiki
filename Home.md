@@ -8,9 +8,9 @@
   - [Links & Resources](#links--resources)
   - [Git Commits](#git-commits)
   - [Trello Set Up](#trello-set-up)
-  - [MVP Features](#mvp-features)
-    - [Client](#client)
-    - [Server](#server)
+  - [Features](#features)
+    - [MVP Client](#mvp-client)
+    - [MVP Server](#mvp-server)
     - [General](#general)
   - [Extra Features](#extra-features)
   - [Local Development: Directions](#local-development-directions)
@@ -83,9 +83,9 @@ creative guide.
 - [ ] Share your board with the project manager that has been assigned to you. If you have not been assigned yet, reach out to your lead PM for guidance
 - [x] Add your Trello URL to your project's README.md file. Commit the change, push it to your repository & submit a pull request
 
-## MVP Features
+## Features
 
-### Client
+### MVP Client
 
 - [ ] Create a standalone frontend app that communicates with the server via API calls
 - [ ] Be able to create a new account on the server (implemented on server)
@@ -98,7 +98,7 @@ creative guide.
 - [ ] Alert the player when someone enters and leaves the current room (implemented on server)
 - [ ] Alert the player when someone in the current room says something (server implementation incomplete)
 
-### Server
+### MVP Server
 
 - [ ] Create a new API endpoint for `say` which broadcasts a message to other players in the current room
 - [ ] Deploy to Heroku
@@ -169,9 +169,10 @@ MVP as soon as you can and get working the list of features.
   - `./manage.py migrate`
 
 - Add rooms to your database
-  - `./manage.py shell`
-  - Copy/paste the contents of `util/create_world.py` into the Python interpreter
-  - Exit the interpreter
+  - ~~`./manage.py shell`~~
+  - ~~Copy/paste the contents of `util/create_world.py` into the Python interpreter~~
+  - ~~Exit the interpreter~~
+  - `./manage.py shell < ./util/create_world.py`
 
 - Run the server
   - `./manage.py runserver`
